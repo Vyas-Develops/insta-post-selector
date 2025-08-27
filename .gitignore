@@ -1,0 +1,47 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.log
+
+# --- Virtual environments ---
+.venv/
+env/
+venv/
+ENV/
+*.egg-info/
+.eggs/
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+# --- IDE / Editor ---
+.vscode/
+.idea/
+
+# --- Environment & secrets ---
+.env
+*.env.*
+
+# --- Data directories ---
+data/uploads/
+data/edits/
+outputs/
+*.db
+
+# --- Cache ---
+.cache/
+.pytest_cache/
+.mypy_cache/
+ruff_cache/
+
+# --- Notebooks ---
+.ipynb_checkpoints/
+
+# --- Docker ---
+*.pid
+*.sock
+logs/

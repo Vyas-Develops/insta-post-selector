@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pillow
+opencv-python-headless
+numpy
+requests
+crewai
+langchain
+langchain-openai
+openai
+python-dotenv
+python-multipart
